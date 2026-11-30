@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Bites | College Canteen</title>
+
+  <!-- Connect CSS file -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Connect JavaScript file -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark">🍴</div>
+      <div>
+        <h1>Campus Bites</h1>
+        <p>Your campus canteen</p>
+      </div>
+    </div>
+
+    <a class="cart-shortcut" href="#cart">
+      🛒 Cart <span id="cart-count">0</span>
+    </a>
+  </header>
+
+  <main>
+
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">FRESH • TASTY • AFFORDABLE</p>
+
+        <h2>
+          Good food.<br>
+          <span>Great campus vibes.</span>
+        </h2>
+
+        <p>
+          Pick your favourites and calculate your bill in seconds.
+        </p>
+
+        <a class="hero-button" href="#menu">
+          Explore menu <span>↓</span>
+        </a>
+      </div>
+
+      <div class="hero-sticker">
+        😋
+        <span>Made for<br>students</span>
+      </div>
+    </section>
+
+    <!-- Food menu -->
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WHAT'S COOKING?</p>
+          <h2>Today's menu</h2>
+        </div>
+
+        <p class="section-note">Choose something delicious</p>
+      </div>
+
+      <div class="food-grid" id="food-list">
+        <!-- Food cards will be added using JavaScript -->
+      </div>
+    </section>
+
+    <!-- Shopping cart -->
+    <section class="cart-section" id="cart">
+      <div class="section-heading cart-heading">
+        <div>
+          <p class="eyebrow">YOUR SELECTION</p>
+
+          <h2>
+            Your cart
+            <span class="cart-heading-count" id="cart-heading-count">(0)</span>
+          </h2>
+        </div>
+
+        <button class="clear-button" id="clear-cart" type="button">
+          Clear cart
+        </button>
+      </div>
+
+      <div class="cart-panel">
+
+        <div id="cart-items" class="cart-items">
+          <div class="empty-cart">
+            <span>🛍️</span>
+            <h3>Your cart is empty</h3>
+            <p>Add something from the menu to get started.</p>
+          </div>
+        </div>
+
+        <div class="bill-row">
+          <span>Total bill</span>
+          <strong id="cart-total">₹0</strong>
+        </div>
+
+        <p class="cart-footnote">
+          This is a demo website. No payment or real order is placed.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      © 2026 Campus Bites
+      <span>•</span>
+      Made with ❤️ for hungry students
+    </p>
+  </footer>
+
+</body>
+</html>
